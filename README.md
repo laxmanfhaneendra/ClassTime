@@ -5,16 +5,18 @@ Class Time is a school management and scheduling platform designed for administr
 ## Product Preview
 
 ### Video Walkthrough
-![Welcome to Class Time](file:///c:/Users/laxma/OneDrive/Desktop/Class_Time-main/welcome%20to%20class%20time.mp4)
+<p align="center">
+  <video src="./welcome%20to%20class%20time.mp4" width="100%" controls></video>
+</p>
 
 ### Interface Snapshots
 <p align="center">
-  <img src="file:///c:/Users/laxma/OneDrive/Desktop/Class_Time-main/Snapshots/Screenshot%202026-01-24%20222935.png" width="45%" />
-  <img src="file:///c:/Users/laxma/OneDrive/Desktop/Class_Time-main/Snapshots/Screenshot%202025-10-03%20102720.png" width="45%" />
+  <img src="./Snapshots/Screenshot%202026-01-24%20222935.png" width="45%" />
+  <img src="./Snapshots/Screenshot%202025-10-03%20102720.png" width="45%" />
 </p>
 <p align="center">
-  <img src="file:///c:/Users/laxma/OneDrive/Desktop/Class_Time-main/Snapshots/Screenshot%202025-10-03%20101004.png" width="45%" />
-  <img src="file:///c:/Users/laxma/OneDrive/Desktop/Class_Time-main/Snapshots/Screenshot%202025-10-03%20100826.png" width="45%" />
+  <img src="./Snapshots/Screenshot%202025-10-03%20101004.png" width="45%" />
+  <img src="./Snapshots/Screenshot%202025-10-03%20100826.png" width="45%" />
 </p>
 
 ## Features
