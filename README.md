@@ -2,6 +2,21 @@
 
 Class Time is a school management and scheduling platform designed for administrators, teachers, and students. It provides tools for managing class sections, rooms, and courses with real-time timetable adjustments and validation.
 
+## Product Preview
+
+### Video Walkthrough
+![Welcome to Class Time](file:///c:/Users/laxma/OneDrive/Desktop/Class_Time-main/welcome%20to%20class%20time.mp4)
+
+### Interface Snapshots
+<p align="center">
+  <img src="file:///c:/Users/laxma/OneDrive/Desktop/Class_Time-main/Snapshots/Screenshot%202026-01-24%20222935.png" width="45%" />
+  <img src="file:///c:/Users/laxma/OneDrive/Desktop/Class_Time-main/Snapshots/Screenshot%202025-10-03%20102720.png" width="45%" />
+</p>
+<p align="center">
+  <img src="file:///c:/Users/laxma/OneDrive/Desktop/Class_Time-main/Snapshots/Screenshot%202025-10-03%20101004.png" width="45%" />
+  <img src="file:///c:/Users/laxma/OneDrive/Desktop/Class_Time-main/Snapshots/Screenshot%202025-10-03%20100826.png" width="45%" />
+</p>
+
 ## Features
 
 - **Administrative Control**: Tools to manage rooms, courses, semesters, and time slots.
